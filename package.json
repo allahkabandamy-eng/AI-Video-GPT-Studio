@@ -1,1 +1,33 @@
+Production deploy
+Didn’t build
+·
+4 min ago
 
+Retry deploy
+Download log
+
+This update didn’t go live
+
+Failed during stage 'Install dependencies': dependency_installation script returned non-zero exit code: 1
+
+Fix it with the agent
+Jump to error
+Started by
+A Git push
+Where
+Production
+Branch
+main
+(opens in a new tab)
+Commit
+6883b97
+(opens in a new tab)
+Deploy ID
+6b2e6ae5f3e5c3701d455e91
+
+Build log
+Jump to error
+
+
+
+Initializing
